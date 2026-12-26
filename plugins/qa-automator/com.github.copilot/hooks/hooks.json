@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 \"${PLUGIN_ROOT}/scripts/block_unsafe_commands.py\"",
+        "powershell": "python \"$env:PLUGIN_ROOT/scripts/block_unsafe_commands.py\"",
+        "timeoutSec": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 \"${PLUGIN_ROOT}/scripts/check_test_hygiene.py\"",
+        "powershell": "python \"$env:PLUGIN_ROOT/scripts/check_test_hygiene.py\"",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

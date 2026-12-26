@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "qa-automator",
+  "version": "1.0.0",
+  "description": "Clean-room QA automation support for Java, Selenium 4, Cucumber BDD, and Karate DSL.",
+  "author": {
+    "name": "YOUR_NAME"
+  },
+  "keywords": [
+    "qa",
+    "selenium",
+    "cucumber",
+    "karate",
+    "test-automation",
+    "self-healing",
+    "java"
+  ]
+}

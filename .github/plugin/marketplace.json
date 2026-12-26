@@ -1,0 +1,14 @@
+{
+  "name": "qa-automation-marketplace",
+  "description": "Clean-room reference marketplace for AI-assisted Java, Selenium 4, Cucumber, and Karate DSL QA automation plugins.",
+  "owner": {
+    "name": "YOUR_NAME"
+  },
+  "plugins": [
+    {
+      "name": "qa-automator",
+      "source": "./plugins/qa-automator",
+      "description": "End-to-end test case automation, @TC/@BS_*/@AS_* hook management, bounded self-healing retries, and failure triage for Java/Selenium/Karate suites."
+    }
+  ]
+}

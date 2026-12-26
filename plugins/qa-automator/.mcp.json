@@ -1,0 +1,18 @@
+{
+  "_template_note": "Optional examples only; these are intentionally not enabled. Copy a configured example into mcpServers locally. Keep credentials in environment variables, never in this file.",
+  "_templates": {
+    "rally": {
+      "command": "node",
+      "args": ["./path/to/your/rally-mcp-server.js"],
+      "env": {
+        "RALLY_API_KEY": "${RALLY_API_KEY}",
+        "RALLY_WORKSPACE_URL": "${RALLY_WORKSPACE_URL}"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    }
+  },
+  "mcpServers": {}
+}

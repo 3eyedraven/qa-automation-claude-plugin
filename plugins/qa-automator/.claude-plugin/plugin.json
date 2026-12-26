@@ -1,0 +1,17 @@
+{
+  "name": "qa-automator",
+  "version": "1.0.0",
+  "description": "Clean-room QA automation support for Java, Selenium 4, Cucumber BDD, and Karate DSL.",
+  "author": {
+    "name": "YOUR_NAME"
+  },
+  "keywords": [
+    "qa",
+    "selenium",
+    "cucumber",
+    "karate",
+    "test-automation",
+    "self-healing",
+    "java"
+  ]
+}
