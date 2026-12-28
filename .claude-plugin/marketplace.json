@@ -8,7 +8,7 @@
     {
       "name": "qa-automator",
       "source": "./plugins/qa-automator",
-      "description": "End-to-end test case automation, @TC/@BS_*/@AS_* hook management, bounded self-healing retries, and failure triage for Java/Selenium/Karate suites."
+      "description": "End-to-end test case automation, @TC/@BS_*/@AS_*/@BF_*/@AF_* hook management, bounded self-healing retries, and failure triage for Java/Selenium/Karate suites."
     }
   ]
 }
