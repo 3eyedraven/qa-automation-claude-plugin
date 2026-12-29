@@ -149,7 +149,7 @@ The stack conventions are modeled as a concrete example of a unified Java/Maven 
 
 ## Hook runtime notes
 
-Claude hooks use `python3` by default. On Windows, if `python3` is unavailable, change the interpreter in `hooks/hooks.json` to `python` or `py -3`.
+Claude hooks use `python3` by default. On Windows, if any version of `python3` is unavailable, change the interpreter in `hooks/hooks.json` to `python` or `py -3`.
 
 The Copilot hook commands use `${PLUGIN_ROOT}` in Bash and `$env:PLUGIN_ROOT` in PowerShell. Confirm placeholder/environment-variable expansion against the installed Copilot CLI version. If Windows only has `python` or `py -3`, update the PowerShell interpreter in `com.github.copilot/hooks/hooks.json` accordingly.
 
